@@ -1,0 +1,16 @@
+
+body{ font-family: Inter, Arial, sans-serif; background:#f4f6f8; color:#111; margin:0; padding:0; }
+header{ background:#0b5fff; color:white; padding:18px 24px; }
+.container{ max-width:1100px; margin:24px auto; padding:0 16px; }
+.controls{ display:flex; justify-content:space-between; gap:24px; align-items:flex-start; margin-bottom:20px; }
+.filters label{ margin-right:12px; }
+.form-add form{ display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
+.form-add input{ padding:6px 8px; border-radius:4px; border:1px solid #ddd; }
+.form-add button{ padding:6px 10px; background:#0b5fff; color:white; border:none; border-radius:6px; cursor:pointer; }
+.charts{ display:flex; gap:20px; flex-wrap:wrap; justify-content:space-between; margin-bottom:24px; }
+.chart-card{ background:white; padding:12px; border-radius:8px; box-shadow:0 6px 18px rgba(14,30,37,0.06); flex:1 1 320px; }
+.flights-table{ width:100%; border-collapse:collapse; background:white; box-shadow:0 6px 18px rgba(14,30,37,0.06); border-radius:8px; overflow:hidden; }
+.flights-table th, .flights-table td{ padding:10px 12px; border-bottom:1px solid #eee; text-align:left; }
+.flights-table th{ background:#f7fafc; font-weight:600; }
+.flights-table tr:last-child td{ border-bottom:none; }
+button{ cursor:pointer; }

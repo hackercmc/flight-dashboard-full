@@ -1,0 +1,60 @@
+
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Flight Management Dashboard</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header><h1>✈️ Flight Management Dashboard</h1></header>
+  <main class="container">
+    <section class="controls">
+      <div class="filters">
+        <label>Airline:
+          <select id="filterAirline"><option value="">All</option></select>
+        </label>
+        <label>Origin:
+          <select id="filterOrigin"><option value="">All</option></select>
+        </label>
+        <label>Status:
+          <select id="filterStatus"><option value="">All</option></select>
+        </label>
+        <button id="applyFilter">Apply</button>
+        <button id="downloadCSV">Download CSV</button>
+      </div>
+
+      <div class="form-add">
+        <h3>Add flight</h3>
+        <form id="addForm">
+          <input name="FlightID" placeholder="FlightID (e.g. VN999)" required>
+          <input name="Airline" placeholder="Airline" required>
+          <input name="Origin" placeholder="Origin (IATA)">
+          <input name="Destination" placeholder="Destination (IATA)">
+          <input name="Date" placeholder="YYYY-MM-DD">
+          <input name="Time" placeholder="HH:MM">
+          <input name="Seats" placeholder="Seats" type="number">
+          <input name="Price" placeholder="Price (VND)" type="number">
+          <input name="Status" placeholder="Status">
+          <button type="submit">Add</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="charts">
+      <div class="chart-card"><canvas id="chartAirline"></canvas></div>
+      <div class="chart-card"><canvas id="chartStatus"></canvas></div>
+      <div class="chart-card"><canvas id="chartRevenue"></canvas></div>
+    </section>
+
+    <section class="table-section">
+      <h2>Flights</h2>
+      <div id="tableWrap"></div>
+    </section>
+  </main>
+
+  <script src="/static/js/app.js"></script>
+</body>
+</html>
